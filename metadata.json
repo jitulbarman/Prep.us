@@ -1,0 +1,6 @@
+{
+  "name": "Prep.us",
+  "description": "Collaborative competitive exam preparation and progress tracker for Jitul and Violina",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
